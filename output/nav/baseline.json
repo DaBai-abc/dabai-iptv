@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-06 02:15",
+ "updated_at": "2026-12-07 02:27",
  "counts": {
   "tickmao 严格验证书源": 335,
   "XIU2 精品书源": 22,
-  "hebijunge 音源插件": 56
+  "hebijunge 音源插件": 58
  },
  "last_run": {
   "book": "2026-12-06",
-  "music": "2026-12-04"
+  "music": "2026-12-07"
  },
  "interval_days": {
   "book": 7,
