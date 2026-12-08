@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07 02:27:07",
+ "generated_at": "2026-12-08 07:03:46",
  "source": "https://tvbox.shenzjd.com/",
  "total": 193,
  "live": 133,
@@ -182,7 +182,7 @@
    "created_at": "2026-10-22 09:34:43",
    "meta": "",
    "links": "",
-   "votes_ok": 5,
+   "votes_ok": 7,
    "votes_bad": 2,
    "last_attempt": "2026-12-03 23:59:09"
   },
@@ -308,7 +308,7 @@
    "created_at": "2026-10-22 09:34:43",
    "meta": "",
    "links": "",
-   "votes_ok": 3,
+   "votes_ok": 4,
    "votes_bad": 3,
    "last_attempt": "2026-12-03 23:59:09"
   },
@@ -434,7 +434,7 @@
    "created_at": "2026-10-22 09:34:43",
    "meta": "",
    "links": "",
-   "votes_ok": 7,
+   "votes_ok": 8,
    "votes_bad": 1,
    "last_attempt": "2026-12-03 23:59:04"
   },
@@ -488,8 +488,8 @@
    "created_at": "2026-10-22 09:34:43",
    "meta": "",
    "links": "",
-   "votes_ok": 16,
-   "votes_bad": 3,
+   "votes_ok": 17,
+   "votes_bad": 2,
    "last_attempt": "2026-12-03 23:59:11"
   },
   {
@@ -1875,7 +1875,7 @@
    "meta": "",
    "links": "",
    "votes_ok": 1,
-   "votes_bad": 1,
+   "votes_bad": 2,
    "last_attempt": "2026-12-03 23:59:02"
   },
   {
@@ -3296,7 +3296,7 @@
    "created_at": "2026-11-07 23:29:09",
    "meta": "",
    "links": "",
-   "votes_ok": 2,
+   "votes_ok": 3,
    "votes_bad": 0,
    "last_attempt": "2026-12-03 23:59:09"
   },
