@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08 07:03:46",
+ "generated_at": "2026-12-09 05:35:11",
  "source": "https://tvbox.shenzjd.com/",
  "total": 193,
  "live": 133,
@@ -111,7 +111,7 @@
    "meta": "",
    "links": "",
    "votes_ok": 10,
-   "votes_bad": 5,
+   "votes_bad": 6,
    "last_attempt": "2026-12-03 23:59:11"
   },
   {
@@ -543,7 +543,7 @@
    "meta": "",
    "links": "",
    "votes_ok": 2,
-   "votes_bad": 1,
+   "votes_bad": 2,
    "last_attempt": "2026-12-03 23:59:11"
   },
   {
@@ -3333,7 +3333,7 @@
    "meta": "",
    "links": "",
    "votes_ok": 0,
-   "votes_bad": 0,
+   "votes_bad": 1,
    "last_attempt": "2026-12-03 23:59:02"
   },
   {
