@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10 09:25:48",
+  "generated_at": "2026-12-11 10:51:49",
   "probed": false,
   "probe_isp": "",
-  "total": 1940,
+  "total": 1944,
   "by_isp": {
-    "any": 1755,
+    "any": 1759,
     "telecom": 0,
     "unicom": 29,
     "mobile": 156
