@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16 09:28:54",
+  "generated_at": "2026-12-17 01:45:28",
   "probed": false,
   "probe_isp": "",
-  "total": 1940,
+  "total": 1935,
   "by_isp": {
-    "any": 1755,
+    "any": 1750,
     "telecom": 0,
     "unicom": 29,
     "mobile": 156
   },
-  "channels": 942,
+  "channels": 940,
   "untested_by_isp": {}
 }
